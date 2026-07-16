@@ -1,0 +1,7 @@
+{
+  "home": {
+    "title": "Trajectory",
+    "subtitle": "Ein minimales Next.js-App-Router-Skelett mit internationalisiertem Routing.",
+    "stack": "Next.js 16 · next-intl · Tailwind v4"
+  }
+}
